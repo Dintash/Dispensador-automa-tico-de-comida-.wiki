@@ -58,10 +58,9 @@ En este proyecto, se busca desarrollar un dispensador automático de comida y ag
 - Autonomía y Comodidad:
    - Los propietarios podrán cumplir con las necesidades alimenticias y de hidratación de sus mascotas, incluso en su ausencia, brindando una solución autónoma y conveniente.
 
-- Seguimiento en Tiempo Real:
-   - La capacidad de monitoreo remoto proporcionará tranquilidad al permitir a los propietarios seguir de cerca el comportamiento alimentario y de hidratación de sus mascotas.
+- El costo:
+   - Ya que el proyecto es un dispensador de comida y hidratación por tanto económicamente se vera beneficiado
 
-- Adaptabilidad a Rutinas:
-   - La personalización de la programación permitirá a los usuarios adaptar el dispensador a las rutinas específicas de sus mascotas, contribuyendo a un estilo de vida saludable.
+
 
 Al abordar estos aspectos, el proyecto aspira a ofrecer una solución integral y tecnológicamente avanzada que mejore la vida cotidiana de los dueños de mascotas, garantizando el bienestar de sus compañeros animales de manera autónoma y accesible desde cualquier lugar.
