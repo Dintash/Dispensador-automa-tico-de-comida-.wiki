@@ -29,3 +29,9 @@
 
 
 ![Imagen de WhatsApp 2023-12-01 a las 00 14 39_7744066f](https://github.com/Dintash/Dispensador-automa-tico-de-comida-/assets/152512753/e41c3d6f-2442-42f5-aeec-471bf7f4fcc8)
+
+
+[PDF CIRCUITO.pdf](https://github.com/Dintash/Dispensador-automa-tico-de-comida-/files/13521007/PDF.CIRCUITO.pdf)
+
+
+[ENRUTADO.pdf](https://github.com/Dintash/Dispensador-automa-tico-de-comida-/files/13521009/ENRUTADO.pdf)
