@@ -1,4 +1,4 @@
-Conclusiones
+# Conclusiones
 
 1. El dispensador automático de comida para mascotas se destaca por su capacidad para mantener un suministro constante de agua fresca mediante la utilización de una fotocelda, asegurando así la hidratación continua de las mascotas.
 
