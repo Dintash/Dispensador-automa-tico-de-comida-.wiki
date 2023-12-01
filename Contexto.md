@@ -1,4 +1,4 @@
-Problemática
+# Problemática
 
 
 En la vida moderna, los propietarios de mascotas a menudo se enfrentan al desafío de cumplir con las necesidades alimenticias de sus compañeros animales debido a las crecientes demandas de tiempo y a diversos factores externos. La falta de disponibilidad para realizar alimentaciones manuales regulares, ya sea por horarios laborales extensos, compromisos sociales o viajes frecuentes, puede resultar en una preocupación constante por el bienestar de las mascotas.
@@ -7,7 +7,7 @@ La acelerada vida cotidiana ha generado un espacio donde la atención ininterrum
 
 La falta de tiempo, disposición o la presencia de factores externos impredecibles se convierten en obstáculos para los propietarios que desean brindar a sus mascotas la atención alimentaria adecuada. En este contexto, el proyecto de dispensador automático de comida y agua se presenta como una respuesta a esta problemática, permitiendo a los propietarios mantener el compromiso con el cuidado de sus mascotas de manera consistente y confiable, incluso en circunstancias que limitan su capacidad de intervención manual.
 
-Objetivos
+# Objetivos
 
 Automatización Confiable: Desarrollar un dispensador de comida para mascotas que funcione de manera automática y confiable, asegurando que las porciones programadas se entreguen puntualmente, incluso en la ausencia prolongada de los dueños.
 
@@ -20,14 +20,14 @@ Monitoreo Remoto: Incorporar tecnología que permita a los dueños monitorear y 
 Alertas y Notificaciones: Implementar un sistema de alertas y notificaciones que informe a los dueños sobre el estado del dispensador, niveles bajos de comida, y cualquier problema operativo, asegurando una gestión proactiva y eficiente.
 
 
-Alcance
+# Alcance
 
 
 **Alcance del Proyecto: Dispensador Automático de Comida y Agua con Monitoreo Móvil**
 
 En este proyecto, se busca desarrollar un dispensador automático de comida y agua para mascotas, permitiendo a los usuarios satisfacer de manera autónoma las necesidades nutricionales y de hidratación de sus compañeros animales. Además, se integrará una interfaz de monitoreo accesible desde dispositivos móviles para ofrecer a los propietarios un control total y la capacidad de seguir de cerca el bienestar de sus mascotas.
 
-Características Principales:
+# Características Principales:
 
 1. **Dosificación Precisa:
    - El dispensador garantizará una dosificación precisa de alimentos secos y agua, ajustada a las necesidades específicas de cada mascota.
@@ -53,7 +53,7 @@ Características Principales:
 8. Conectividad Inalámbrica:
    - La conectividad inalámbrica permitirá una fácil integración con dispositivos móviles para un control remoto y monitoreo sin problemas.
 
-Beneficios para el Usuario:
+# Beneficios para el Usuario:
 
 - Autonomía y Comodidad:
    - Los propietarios podrán cumplir con las necesidades alimenticias y de hidratación de sus mascotas, incluso en su ausencia, brindando una solución autónoma y conveniente.
