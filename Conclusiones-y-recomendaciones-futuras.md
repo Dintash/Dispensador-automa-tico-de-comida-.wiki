@@ -13,7 +13,7 @@
 En resumen, el dispensador automático no solo cumple con los objetivos específicos del proyecto, sino que también ofrece beneficios adicionales, convirtiéndose en una solución completa y tecnológicamente avanzada para el cuidado de las mascotas.
 
 
-Recomendaciones para trabajos futuras
+# Recomendaciones para trabajos futuras
 
 
 1. Integración de Inteligencia Artificial (IA):
