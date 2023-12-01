@@ -10,3 +10,5 @@ https://github.com/Dintash/Dispensador-automa-tico-de-comida-/assets/152512753/c
 
 ![image](https://github.com/Dintash/Dispensador-automa-tico-de-comida-/assets/147168924/243e4f8d-f9a3-4fd2-b5b1-f35bbb11e1c8)
 
+
+![image](https://github.com/Dintash/Dispensador-automa-tico-de-comida-/assets/147168924/dcb1f06b-2145-4796-84ba-3f10f5783299)
